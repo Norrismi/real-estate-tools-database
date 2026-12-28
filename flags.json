@@ -1,0 +1,86 @@
+[
+  {
+    "tool": "Follow Up Boss",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCJUwAxAg9ad48PQHQ, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://www.cloudtalk.io/blog/follow-up-boss-pricing/",
+    "recorded_cost": "Grow $58/month, Pro $416/month (10 users), Platform $833/month (30 users), Dialer add-on $33/user/month"
+  },
+  {
+    "tool": "Lofty (formerly Chime)",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCLjcpc3N6UeJ3swWd, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://www.sierrainteractive.com/insights/blog/best-real-estate-crm/",
+    "recorded_cost": "~$449+/mo"
+  },
+  {
+    "tool": "ShowingTime (Appointment Center)",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCMtKMtVvgh7LtTcRC, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://showingtime.com/solutions/showings-and-offers/support",
+    "recorded_cost": "not found"
+  },
+  {
+    "tool": "Calendly",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCPW4HGgR6sRQ17PMg, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://agiled.app/blog/best-scheduling-software-for-real-estate",
+    "recorded_cost": "not found"
+  },
+  {
+    "tool": "ListedKit",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCQanoBH7RJtefmPnW, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://www.listedkit.com/best-tc-software",
+    "recorded_cost": "$14.99 per contract intake (pay-per-use model)."
+  },
+  {
+    "tool": "DocJacket",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCSA3ZLZYYpoTNk7Uw, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://www.docjacket.com/blog/best-transaction-coordinator-software",
+    "recorded_cost": "From $29/user/month."
+  },
+  {
+    "tool": "SkySlope",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCVLJH32dVP4K9HcUt, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://rebillion.ai/blog/2026/02/28/ai-transaction-coordinator-tools/",
+    "recorded_cost": "$49-149/month per coordinator."
+  },
+  {
+    "tool": "ListingAI",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCWN4Jy1MMJY6KisRH, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://www.listingai.co/pricing",
+    "recorded_cost": "Essential $19/month, Professional $36/month, Expert $150/month, plus Free tier"
+  },
+  {
+    "tool": "EstatePass Listing Description Generator",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCXXG5hVzMQhjnXVW2, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://www.estatepass.ai/best/listing-description-generator/",
+    "recorded_cost": "Free."
+  },
+  {
+    "tool": "Claude (via claude.ai) for listing descriptions",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCYdyKYdGwUzGs3Hq8, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://www.hermify.io/en/blog/ai-assistant-for-real-estate-agents",
+    "recorded_cost": "$20/month (Claude Pro), likely already covered if the client has a subscription from other AI-Assisted recommendations."
+  },
+  {
+    "tool": "Coffee & Contracts",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCakyPVqTtyzGF1Tev, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://coffeecontracts.com/pricing",
+    "recorded_cost": "$74/month."
+  },
+  {
+    "tool": "Buffer",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCcHFwZ3gNYPQAeUtF, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://buffer.com/pricing",
+    "recorded_cost": "Essentials $5/month per channel (yearly), Team $10/month per channel (yearly)"
+  },
+  {
+    "tool": "Structurely",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCfR2Lx2E8ki6nYGha, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://www.layer3labs.io/comparisons/best-ai-chatbot-for-real-estate",
+    "recorded_cost": "$99\u2013$499/mo"
+  },
+  {
+    "tool": "Freshchat (Freshworks)",
+    "reason": "Claude verification call failed: 401 invalid x-api-key (request_id: req_011CiUyCgKbErkpG6RwM4pv5, path: /v1/messages, type: authentication_error)",
+    "source_url": "https://www.crescendo.ai/blog/best-real-estate-chatbots-with-ai",
+    "recorded_cost": "Starts from $1.25 per resolution"
+  }
+]
